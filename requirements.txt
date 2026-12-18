@@ -1,0 +1,2 @@
+numpy>=1.26
+# Optionnels / Optional : opencv-python>=4.8, ultralytics>=8.0
